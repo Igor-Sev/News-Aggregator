@@ -1,0 +1,8 @@
+sql
+go get github.com/jackc/pgx/v5
+
+rss
+github.com/mmcdole/gofeed
+
+Эта ошибка в Go означает, что стандартный пакет database/sql не может найти реализацию драйвера для "postgres", так как вы его не импортировали
+github.com/lib/pq

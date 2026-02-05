@@ -1,0 +1,8 @@
+{
+  "rss": [
+    "https://habr.com",
+    "https://3dnews.ru",
+    "https://bits.media"
+  ],
+  "request_period": 3600
+}
